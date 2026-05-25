@@ -1,11 +1,11 @@
-import OS
+import os
 
 import asyncio
 from aiogram import Bot, Dispatcher
 from aiogram.types import Message
 from aiogram.filters import Command
 
-BOT_TOKEN = os.getenv("BOT_TOKEN")
+BOT_TOKEN = "8776628808:AAFsx4z5Zr_xK9yMBQqkp0B1uNZckO06HQQ"
 
 bot = Bot(token=BOT_TOKEN)
 dp = Dispatcher()

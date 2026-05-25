@@ -1,5 +1,14 @@
 [
     {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
         "label": "asyncio",
         "kind": 6,
         "isExtraImport": true,
@@ -45,7 +54,7 @@
         "kind": 5,
         "importPath": "src.main",
         "description": "src.main",
-        "peekOfCode": "BOT_TOKEN = \"8776628808:AAFsx4z5Zr_xK9yMBQqkp0B1uNZckO06HQQ\"\nbot = Bot(token=BOT_TOKEN)\ndp = Dispatcher()\n@dp.message(Command(\"start\"))\nasync def handle_start(message: Message):\n    await message.answer(\"Hello!\")\nasync def handler(event: dict, context):\n    return {\"statusCode\": 200, \"body\": \"\"}\nasync def main():\n    await dp.start_polling(bot)",
+        "peekOfCode": "BOT_TOKEN = \"8776628808:AAFsx4z5Zr_xK9yMBQqkp0B1uNZckO06HQQ\"\nbot = Bot(token=BOT_TOKEN)\ndp = Dispatcher()\n@dp.message(Command(\"start\"))\nasync def handle_start(message: Message):\n    await message.answer(\"Hello!\")\nasync def handler(event: dict, context):\n    print(f\"{event=}\")\n    print(f\"{context=}\")\n    return {\"statusCode\": 200, \"body\": \"\"}",
         "detail": "src.main",
         "documentation": {}
     },
@@ -54,7 +63,7 @@
         "kind": 5,
         "importPath": "src.main",
         "description": "src.main",
-        "peekOfCode": "bot = Bot(token=BOT_TOKEN)\ndp = Dispatcher()\n@dp.message(Command(\"start\"))\nasync def handle_start(message: Message):\n    await message.answer(\"Hello!\")\nasync def handler(event: dict, context):\n    return {\"statusCode\": 200, \"body\": \"\"}\nasync def main():\n    await dp.start_polling(bot)\nif __name__ == \"__main__\":",
+        "peekOfCode": "bot = Bot(token=BOT_TOKEN)\ndp = Dispatcher()\n@dp.message(Command(\"start\"))\nasync def handle_start(message: Message):\n    await message.answer(\"Hello!\")\nasync def handler(event: dict, context):\n    print(f\"{event=}\")\n    print(f\"{context=}\")\n    return {\"statusCode\": 200, \"body\": \"\"}\nasync def main():",
         "detail": "src.main",
         "documentation": {}
     },
@@ -63,7 +72,7 @@
         "kind": 5,
         "importPath": "src.main",
         "description": "src.main",
-        "peekOfCode": "dp = Dispatcher()\n@dp.message(Command(\"start\"))\nasync def handle_start(message: Message):\n    await message.answer(\"Hello!\")\nasync def handler(event: dict, context):\n    return {\"statusCode\": 200, \"body\": \"\"}\nasync def main():\n    await dp.start_polling(bot)\nif __name__ == \"__main__\":\n    asyncio.run(main())",
+        "peekOfCode": "dp = Dispatcher()\n@dp.message(Command(\"start\"))\nasync def handle_start(message: Message):\n    await message.answer(\"Hello!\")\nasync def handler(event: dict, context):\n    print(f\"{event=}\")\n    print(f\"{context=}\")\n    return {\"statusCode\": 200, \"body\": \"\"}\nasync def main():\n    await dp.start_polling(bot)",
         "detail": "src.main",
         "documentation": {}
     }
